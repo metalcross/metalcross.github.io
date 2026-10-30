@@ -47,11 +47,7 @@ window.SITE = {
   categories: {
     ts:  { name: "Instantaneous-field time-series prediction" },
     mf:  { name: "Geometry-to-mean-field prediction" },
-    gen: { name: "Geometry-to-instantaneous-field generation" }
-  },
-  domains: {
-    urban: { name: "Urban microclimate" },
-    pde:   { name: "General PDE / turbulence" }
+    gen: { name: "Instantaneous-field generation" }
   },
 
   main: [
