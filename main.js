@@ -43,9 +43,10 @@
   var email = Array.isArray(P.email) ? P.email.join("@") : "";
   var ICON = {
     cap: '<svg class="s-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 3.5 1 9l11 5.5 9-4.5v6h2V9L12 3.5zM5 12.6V16c0 1.9 3.1 3.5 7 3.5s7-1.6 7-3.5v-3.4l-7 3.5-7-3.5z"/></svg>',
-    mail: '<svg class="s-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3.5 4.5h17A1.5 1.5 0 0 1 22 6v.6l-10 6.1L2 6.6V6a1.5 1.5 0 0 1 1.5-1.5zM2 8.9l10 6.1 10-6.1V18a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18V8.9z"/></svg>'
+    mail: '<svg class="s-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M3.5 4.5h17A1.5 1.5 0 0 1 22 6v.6l-10 6.1L2 6.6V6a1.5 1.5 0 0 1 1.5-1.5zM2 8.9l10 6.1 10-6.1V18a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18V8.9z"/></svg>',
+    doc: '<svg class="s-ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm7 1.5V9h5.5L13 3.5zM8 13h8v1.6H8V13zm0 3.4h8V18H8v-1.6z"/></svg>'
   };
-  var contact = P.links.map(function (l) { return '<a href="' + l.href + '">' + ICON.cap + esc(l.label) + "</a>"; }).join("") +
+  var contact = P.links.map(function (l) { return '<a href="' + l.href + '"' + (l.newTab ? ' target="_blank" rel="noopener"' : "") + ">" + (ICON[l.icon] || ICON.cap) + esc(l.label) + "</a>"; }).join("") +
     (email ? '<a href="mailto:' + email + '">' + ICON.mail + esc(email) + "</a>" : "");
   $("name").textContent = P.name;
   $("name-zh").textContent = P.nameZh;
@@ -254,7 +255,7 @@
   }
   function item(p) {
     var v = full(p.venue), tags = [];
-    if (/\(Spotlight\)/.test(v)) { v = v.replace(/\s*\(Spotlight\)/, " Spotlight"); tags.push(badge("top", "Top", "5.1% of accepted papers")); }
+    if (/\(Spotlight\)/.test(v)) { v = v.replace(/\s*\(Spotlight\)/, " Spotlight"); tags.push(badge("top", "Top", "1.3% of submissions")); }
     var mt = (S.venueMetrics || {})[v];
     if (mt && mt.jif) tags.push('<span class="s-cap-row">' + badge("jcr", "IF", mt.jif) + "</span>");
     if (p.cites) tags.push(badge("cite", "Cited by", String(p.cites)));

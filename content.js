@@ -5,7 +5,8 @@ window.SITE = {
     roles: ["PhD Student, School of Computer Science, McGill University", "Visiting Scholar, Department of EECS, University of Tennessee, Knoxville"],
     email: ["shaoxiang.qin", "mail.mcgill.ca"],
     links: [
-      { label: "Google Scholar", href: "https://scholar.google.com/citations?hl=en&user=aGB2exIAAAAJ" }
+      { label: "Google Scholar", href: "https://scholar.google.com/citations?hl=en&user=aGB2exIAAAAJ" },
+      { label: "CV", href: "Shaoxiang_Qin_CV.pdf", icon: "doc", newTab: true }
     ],
 
     bio: [
