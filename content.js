@@ -78,7 +78,7 @@ window.SITE = {
       links: [{ label: "Paper", href: "https://arxiv.org/abs/2609.36056" }, { label: "Code", href: "https://github.com/DUAL-Xiao/GeoWind2Plan/" }, { label: "Demo", href: "https://geowind2plan.com/" }] },
     { n: 7, year: 2026, cat: "ts", dom: "pde",
       title: "Scale-Split neural operator for memory- and data-efficient 3D turbulence prediction",
-      authors: "<b>Shaoxiang Qin</b>, Yucheng Zhao, Zongyi Li, Liangzhu (Leon) Wang, Xiongye Xiao", venue: "arXiv:2609.38977", vyear: "2026",
+      authors: "<b>Shaoxiang Qin</b>, Yucheng Zhao, Zongyi Li, Liangzhu (Leon) Wang, Xiongye Xiao", venue: "ICLR 2027", vyear: "2027",
       links: [{ label: "Paper", href: "https://arxiv.org/abs/2609.38977" }] },
     { n: 8, year: 2026, cat: "gen", dom: "urban",
       title: "Conditional flow matching for generation of 3D multi-variable instantaneous urban microclimate fields",
